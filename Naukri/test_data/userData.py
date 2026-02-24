@@ -1,3 +1,4 @@
 class userData:
-    usr = "shiva_koty@outlook.com"
-    pwd = "Nanna*123#"
+    usr = "example@gmail.com" #Provide your credentials
+
+    pwd = "Test@123"
